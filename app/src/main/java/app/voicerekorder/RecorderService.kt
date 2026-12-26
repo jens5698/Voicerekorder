@@ -82,7 +82,7 @@ class RecorderService : Service() {
             r.setAudioEncoder(MediaRecorder.AudioEncoder.AAC)
             r.setAudioChannels(1)
             r.setAudioSamplingRate(44_100)
-            r.setAudioEncodingBitRate(128_000)
+            r.setAudioEncodingBitRate(96_000)
             r.setOutputFile(store.tempFile.path)
             r.setOnErrorListener { _, _, _ -> stopAndSave() }
             r.prepare()

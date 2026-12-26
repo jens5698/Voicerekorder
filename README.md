@@ -4,7 +4,7 @@ Einfache Voicerekorder-App für Android (ab Android 8.0), geschrieben in Kotlin 
 
 - Aufnehmen mit Pause, Zeit- und Pegelanzeige, auch bei ausgeschaltetem Bildschirm
 - Aufnahmen abspielen, spulen, umbenennen, teilen, als Kopie speichern und löschen
-- Format: AAC in `.m4a`, mono, 44,1 kHz, 128 kbit/s (etwa 1 MB pro Minute)
+- Format: AAC in `.m4a`, mono, 44,1 kHz, 96 kbit/s (etwa 0,7 MB pro Minute)
 - Kein Internetzugriff: Aufnahmen bleiben auf dem Gerät
 
 Die Aufnahmen liegen im privaten Speicher der App und werden **beim Deinstallieren mitgelöscht**.
