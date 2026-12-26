@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Voicerekorder</string>
+    <string name="record">Aufnahme starten</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="stop">Stoppen und speichern</string>
+    <string name="play">Abspielen</string>
+    <string name="more">Weitere Aktionen</string>
+    <string name="rename">Umbenennen</string>
+    <string name="share">Teilen</string>
+    <string name="export">Kopie speichern unter …</string>
+    <string name="delete">Löschen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="name">Name</string>
+    <string name="open_settings">Einstellungen</string>
+    <string name="empty">Noch keine Aufnahmen.\nTippe unten auf das Mikrofon.</string>
+    <string name="recording">Aufnahme läuft</string>
+    <string name="paused">Aufnahme pausiert</string>
+    <string name="ready">Bereit</string>
+    <string name="channel">Laufende Aufnahme</string>
+    <string name="delete_question">„%1$s“ löschen?</string>
+    <string name="delete_text">Die Aufnahme wird endgültig gelöscht.</string>
+    <string name="default_name">Aufnahme %1$s</string>
+    <string name="mic_denied">Ohne Mikrofon-Berechtigung kann die App nicht aufnehmen.</string>
+    <string name="error_start">Das Mikrofon konnte nicht gestartet werden.</string>
+    <string name="error_save">Die Aufnahme war zu kurz oder konnte nicht gespeichert werden.</string>
+    <string name="error_play">Die Aufnahme konnte nicht abgespielt werden.</string>
+    <string name="error_rename">Umbenennen nicht möglich. Vielleicht ist der Name schon vergeben.</string>
+    <string name="error_export">Die Kopie konnte nicht gespeichert werden.</string>
+    <string name="exported">Kopie gespeichert.</string>
+</resources>
